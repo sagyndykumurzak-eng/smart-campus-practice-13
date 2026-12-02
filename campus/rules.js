@@ -15,3 +15,10 @@ function decide(room, start, duration) {
   if (room.bookings.some(([first,last]) => begin < last && first < end)) return 'OVERLAP';
   return 'FREE';
 }
+
+function feedbackFor(code, duration) {
+  if (code === 'DURATION' && /^\d{1,3}$/.test(duration) && Number(duration) > 120) {
+    return 'Bookings can last up to 120 minutes. Enter 120 minutes or less.';
+  }
+  return feedback[code];
+}
