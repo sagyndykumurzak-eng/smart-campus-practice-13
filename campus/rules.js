@@ -17,7 +17,7 @@ function decide(room, start, duration) {
 }
 
 function feedbackFor(code, duration) {
-  if (code === 'DURATION' && /^\d{1,3}$/.test(duration) && Number(duration) > 120) {
+  if (code === 'DURATION' && /^\d+$/.test(duration) && Number(duration) > 120) {
     return 'Bookings can last up to 120 minutes. Enter 120 minutes or less.';
   }
   return feedback[code];

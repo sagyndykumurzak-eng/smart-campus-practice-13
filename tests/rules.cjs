@@ -15,6 +15,8 @@ const atlas = api.rooms[0];
 const message = duration => api.feedbackFor(api.decide(atlas, '11:00', duration), duration);
 check('121 minutes explains the limit', message('121'),
   'Bookings can last up to 120 minutes. Enter 120 minutes or less.');
+check('1000 minutes explains the limit', message('1000'),
+  'Bookings can last up to 120 minutes. Enter 120 minutes or less.');
 check('120 minutes still available', message('120'), 'Available');
 check('zero retains generic feedback', message('0'), 'Enter 1–120 whole minutes');
 check('fraction retains generic feedback', message('1.5'), 'Enter 1–120 whole minutes');
