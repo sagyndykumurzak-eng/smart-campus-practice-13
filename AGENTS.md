@@ -1,0 +1,4 @@
+# Smart Campus room checker
+Use fictional room data and the fixed 09:00 clock. Open campus/index.html. Use node tests/rules.cjs campus for the domain suite. JavaScript is dependency-free. The static page requires no build. Run node --check on changed scripts. Run the browser scenarios whenever presentation or filtering changes.
+Keep room fixtures in data.js, interval decisions in rules.js, filters in filter.js and DOM events in ui.js. Use textContent and explicit reason codes. Preserve half-open intervals and the immutable booking list. A request only checks a slot.
+Safe actions are reading source, editing the assigned modules and running local tests. Never use secrets, deploy, delete user data, change dependencies without review or merge automatically. Stop on unknown requirements or a failing regression. Provide a focused diff, commands, log and remaining risks for student approval.

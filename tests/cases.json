@@ -1,0 +1,10 @@
+[
+ ["T1 free","11:30","30",false,"FREE"],["T2 overlap","10:15","30",false,"OVERLAP"],
+ ["T3 blocked","11:30","30",true,"BLOCKED"],["T4 zero","11:30","0",false,"DURATION"],
+ ["T5 over limit","11:30","121",false,"DURATION"],["T6 past","08:59","30",false,"PAST"],
+ ["T7 adjacent","11:00","30",false,"FREE"],["T8 repeat","11:00","30",false,"FREE"],
+ ["T9 max","11:00","120",false,"FREE"],["T10 starts now","09:00","30",false,"PAST"],
+ ["T11 blank","","30",false,"TIME"],["T12 fractional","11:30","1.5",false,"DURATION"],
+ ["T13 midnight rollover","23:55","10",false,"END"],["T14 touches start","09:30","30",false,"FREE"],
+ ["T15 cross by one minute","09:31","30",false,"OVERLAP"],["T16 malformed","25:00","30",false,"TIME"]
+]
