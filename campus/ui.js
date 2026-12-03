@@ -22,7 +22,7 @@ function currentCode() {
 function refreshDecision() {
   const room = currentRoom();
   el('details').textContent = room ? room.capacity+' seats · '+room.gear.join(' / ') : '';
-  el('status').textContent = room ? feedback[currentCode()] : 'No matching rooms. Check attendees and equipment.';
+  el('status').textContent = room ? feedbackFor(currentCode(), el('duration').value) : 'No matching rooms. Check attendees and equipment.';
   el('explanation').hidden = true;
 }
 el('filters').addEventListener('input',refreshRooms);
